@@ -1,0 +1,9 @@
+Framework,Correction,Both_Significant,Raw_Only,Adjusted_Only,Neither_Significant,Unique_Significant_Counties,Agreement_Pct
+Conventional,Unadjusted,33,5,1,120,39,96.22641509433963
+Conventional,BY,0,0,0,159,0,100.0
+Conventional,BH,0,0,0,159,0,100.0
+Conventional,Holm,0,0,0,159,0,100.0
+Conditional,Unadjusted,37,3,2,117,42,96.85534591194968
+Conditional,BY,1,0,0,158,1,100.0
+Conditional,BH,7,1,3,148,11,97.48427672955975
+Conditional,Holm,1,0,0,158,1,100.0

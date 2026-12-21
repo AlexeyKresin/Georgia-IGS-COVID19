@@ -1,0 +1,2 @@
+County_FIPS,County,N_Tracts,N_Switched,Transition_Rate_Pct,Expected_Rate_Pct,Adjusted_Difference_pp,N_Neighbors_Queen,Local_I_Raw,Local_I_Adjusted,Conditional_Raw_P_BY,Conditional_Adjusted_P_BY,Conditional_Raw_LISA_Class_BY,Conditional_Adjusted_LISA_Class_BY
+13139,Hall County,50,24,48.0,22.236906059555544,25.763093940444456,9,1.077982694232614,1.0213284353948309,0.020163866591085353,0.020163866591085353,HH,HH

@@ -1,0 +1,11 @@
+County_FIPS,County,N_Tracts,N_Switched,Transition_Rate_Pct,Expected_Rate_Pct,Adjusted_Difference_pp,Local_Quadrant_Raw,Local_Quadrant_Adjusted,Conditional_Raw_LISA_Class_BY,Conditional_Adjusted_LISA_Class_BY,Conditional_Raw_LISA_Class_BH,Conditional_Adjusted_LISA_Class_BH,Role
+13139,Hall County,50,24,48.0,22.236906059555544,25.763093940444456,HH,HH,HH,HH,HH,HH,Focal county
+13187,Lumpkin County,8,6,75.0,21.800247264040674,53.19975273595932,HH,HH,Not significant,Not significant,HH,HH,Neighbor
+13085,Dawson County,4,2,50.0,19.24198250728863,30.75801749271137,HH,HH,Not significant,Not significant,Not significant,HH,Neighbor
+13013,Barrow County,18,9,50.0,22.653002182958026,27.346997817041974,HH,HH,Not significant,Not significant,Not significant,Not significant,Neighbor
+13157,Jackson County,17,7,41.17647058823529,19.625999383323368,21.550471204911922,HH,HH,Not significant,Not significant,Not significant,Not significant,Neighbor
+13137,Habersham County,11,4,36.36363636363637,21.611819953925217,14.75181640971115,HH,HH,Not significant,Not significant,Not significant,Not significant,Neighbor
+13311,White County,9,3,33.33333333333333,22.344271171756557,10.989062161576772,HH,HH,Not significant,Not significant,Not significant,Not significant,Neighbor
+13011,Banks County,4,1,25.0,24.358512020792723,0.6414879792072767,HH,HH,Not significant,Not significant,Not significant,Not significant,Neighbor
+13135,Gwinnett County,200,36,18.0,24.365976524834384,-6.365976524834384,LH,LH,Not significant,Not significant,Not significant,LH,Neighbor
+13117,Forsyth County,48,4,8.333333333333332,19.939435761076915,-11.606102427743583,LH,LH,Not significant,Not significant,Not significant,Not significant,Neighbor

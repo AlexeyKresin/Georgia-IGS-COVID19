@@ -1,0 +1,9 @@
+Analysis,Correction,Both_Significant,Conventional_Only,Conditional_Only,Neither_Significant,Agreement_Pct,Significant_Jaccard
+Raw transition rate,Unadjusted,16,22,24,97,71.06918238993711,0.25806451612903225
+Raw transition rate,BY,0,0,1,158,99.37106918238993,0.0
+Raw transition rate,BH,0,0,8,151,94.96855345911949,0.0
+Raw transition rate,Holm,0,0,1,158,99.37106918238993,0.0
+Baseline-adjusted difference,Unadjusted,12,22,27,98,69.18238993710692,0.19672131147540983
+Baseline-adjusted difference,BY,0,0,1,158,99.37106918238993,0.0
+Baseline-adjusted difference,BH,0,0,10,149,93.71069182389937,0.0
+Baseline-adjusted difference,Holm,0,0,1,158,99.37106918238993,0.0

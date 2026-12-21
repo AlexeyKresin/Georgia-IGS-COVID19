@@ -1,0 +1,17 @@
+File,Rows,Columns,Size_KB,Validation
+local_observed_validation.csv,2.0,9.0,0.451171875,PASS
+local_observed_quadrants.csv,2.0,6.0,0.107421875,PASS
+local_conventional_inference.csv,318.0,36.0,128.5703125,PASS
+local_conditional_inference.csv,318.0,35.0,125.7021484375,PASS
+local_all_inference_results.csv,636.0,36.0,254.13671875,PASS
+local_framework_comparison.csv,318.0,37.0,134.421875,PASS
+local_framework_agreement.csv,8.0,8.0,0.65234375,PASS
+local_sample_size_summary.csv,20.0,14.0,2.3115234375,PASS
+local_raw_adjusted_agreement.csv,8.0,8.0,0.4501953125,PASS
+local_primary_county_profiles.csv,1.0,14.0,0.4052734375,PASS
+local_supplementary_county_profiles.csv,11.0,11.0,1.3916015625,PASS
+hall_county_neighborhood.csv,10.0,14.0,1.6708984375,PASS
+hall_county_neighborhood_summary.csv,7.0,2.0,0.3271484375,PASS
+local_county_attributes.csv,159.0,125.0,179.6396484375,PASS
+local_spatial_inference_counties.gpkg,159.0,126.0,1032.0,PASS
+local_research_metadata.json,,,1.2841796875,PASS

@@ -1,0 +1,43 @@
+{
+    "experiment": "Experiment 2",
+    "step": "2I.5 — Local spatial inference",
+    "study_period": [
+        2019,
+        2021
+    ],
+    "study_region": "Georgia, United States",
+    "retained_counties": 159,
+    "retained_census_tracts": 2627,
+    "observed_switched_tracts": 569,
+    "spatial_weights": "Queen contiguity",
+    "weights_transformation": "Row-standardized",
+    "local_inference_simulations": 99999,
+    "original_simulation_seed": 42,
+    "additional_simulation_seed": 43,
+    "hypotheses_per_framework": 318,
+    "significance_level": 0.05,
+    "p_value_definition": "Two-sided doubled minimum empirical tail",
+    "primary_framework": "Conditional",
+    "primary_multiple_testing_correction": "Benjamini-Yekutieli",
+    "supplementary_corrections": [
+        "Benjamini-Hochberg",
+        "Holm"
+    ],
+    "baseline_cluster_counts": [
+        950,
+        1029,
+        648
+    ],
+    "baseline_cluster_switches": [
+        174,
+        198,
+        197
+    ],
+    "primary_significant_counties": [
+        "Hall County"
+    ],
+    "primary_significant_hypotheses": 2,
+    "supplementary_BH_significant_hypotheses": 18,
+    "supplementary_BH_unique_counties": 11,
+    "interpretation": "Observational spatial associations, not causal effects."
+}

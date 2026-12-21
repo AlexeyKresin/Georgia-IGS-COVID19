@@ -1,0 +1,8 @@
+Metric,Value
+Neighboring counties,9.0
+Neighbor retained tracts,319.0
+Neighbor switched tracts,72.0
+Mean neighbor transition rate (%),37.4674192909487
+Weighted neighbor transition rate (%),22.570532915360502
+Mean neighbor adjusted difference (pp),15.696169649837982
+Weighted neighbor adjusted difference (pp),-0.499425287059398
