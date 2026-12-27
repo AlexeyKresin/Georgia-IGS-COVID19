@@ -88,3 +88,27 @@ Access to the original datasets is subject to the respective data providers' ter
 ## License
 
 Licensing and public release arrangements will be determined upon completion of the research and approval by the research team.
+
+
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/AlexeyKresin/Georgia-IGS-COVID19.git
+cd Georgia-IGS-COVID19
+```
+
+Install the required Python dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Launch Jupyter Notebook:
+
+```bash
+jupyter notebook
+```
+
