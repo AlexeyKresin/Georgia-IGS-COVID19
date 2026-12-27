@@ -1,0 +1,28 @@
+
+# Data Processing
+numpy
+pandas
+scipy
+openpyxl
+
+# Machine Learning
+scikit-learn
+xgboost
+shap
+
+# Statistical Analysis
+statsmodels
+
+# Data Visualization
+matplotlib
+seaborn
+
+# Geographic and Spatial Analysis
+geopandas
+shapely
+pyproj
+folium
+
+# Jupyter Environment
+jupyter
+ipykernel
